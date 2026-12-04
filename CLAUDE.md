@@ -8,13 +8,6 @@ SaylorMemes is a React TypeScript web application built with Vite that showcases
 
 ## Commands
 
-### Development
-- **Run development server**: `npm run dev`
-- **Build the project**: `npm run build`
-- **Lint the code**: `npm run lint`
-- **Preview production build**: `npm run preview`
-- **Deploy to Firebase**: `npm run deploy`
-
 ### Firebase Commands
 - **Deploy Firebase Functions**: `cd functions && npm run deploy`
 - **Deploy only hosting**: `firebase deploy --only hosting`
